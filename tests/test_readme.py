@@ -47,15 +47,15 @@ class TestReadmeIsAccurate(unittest.TestCase):
         cls.readme = read(README)
 
     def test_install_and_layout(self):
-        self.assertIn("npx skills add indranilbanerjee/digital-marketing-pro-agent-readiness", self.readme)
-        self.assertIn("git clone https://github.com/indranilbanerjee/digital-marketing-pro-agent-readiness",
+        self.assertIn("npx skills add Schinchu/agent-readiness-audit", self.readme)
+        self.assertIn("git clone https://github.com/Schinchu/agent-readiness-audit",
                       self.readme)
         self.assertIn("skills/agent-readiness-audit", self.readme)
         self.assertIn("~/.claude/skills/agent-readiness-audit", self.readme)
         self.assertGreaterEqual(len(self.readme.split()), 400)
 
     def test_exactly_one_link_back_to_the_suite_in_its_own_section(self):
-        links = re.findall(r"https://github\.com/indranilbanerjee/digital-marketing-pro(?![\w-])", self.readme)
+        links = re.findall(r"https://github\.com/Schinchu/digital-marketing-pro(?![\w-])", self.readme)
         self.assertEqual(len(links), 1)
         section = self.readme.split("## Part of Digital Marketing Pro")[1]
         self.assertIn(links[0], section)
