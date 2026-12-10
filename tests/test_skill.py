@@ -37,7 +37,7 @@ PLUGIN_ONLY = [
 ]
 
 ROLE_LABEL = {"search": "search", "user": "user fetch", "ads": "ads", "training": "training"}
-DMP_URL = r"https://github\.com/Schinchu/digital-marketing-pro(?![\w-])"
+DMP_URL = r"https://github\.com/shubham-chinchalkar/digital-marketing-pro(?![\w-])"
 
 
 class TestSkillHygiene(unittest.TestCase):

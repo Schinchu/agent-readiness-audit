@@ -11,7 +11,7 @@ Fixes and hardening from a code review:
 - **`--fetch` honesty:** a page that could not be fetched used to vanish, leaving the HTML checks "skipped" with a message that said no HTML was supplied. They now say which page failed and why.
 - **`--fetch` limits:** a response is read up to 5 MB, so a huge or endless response can't exhaust memory.
 - **Speed:** robots.txt wildcard rules are compiled once instead of on every comparison; `--expect` lower-cases the page once.
-- **Links:** every repository link now points to this account's projects; the parity tests run against [Schinchu/digital-marketing-pro](https://github.com/Schinchu/digital-marketing-pro), which carries the same script.
+- **Links:** every repository link now points to this account's projects; the parity tests run against [shubham-chinchalkar/digital-marketing-pro](https://github.com/shubham-chinchalkar/digital-marketing-pro), which carries the same script.
 - **Housekeeping:** removed a docstring pointing at a test file that is not in this repository.
 
 Added:

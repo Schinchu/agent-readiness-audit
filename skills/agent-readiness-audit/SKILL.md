@@ -169,4 +169,4 @@ agent-readiness/{YYYY-MM-DD}/
 - **Not a recommendation engine for llms.txt.** Google says it does not use such files; the script's output carries that note and this skill never advises it as a Google lever.
 - **Not a rendering test, a full technical crawl or a Merchant Center diagnostic.** It reads the files you give it.
 - **Not a legal or policy opinion.** Training-crawler stance and checkout opt-in are the owner's decisions.
-- **Not the whole marketing suite.** The audit is extracted from [Digital Marketing Pro](https://github.com/Schinchu/digital-marketing-pro), where it sits beside broader SEO, content and paid-media skills.
+- **Not the whole marketing suite.** The audit is extracted from [Digital Marketing Pro](https://github.com/shubham-chinchalkar/digital-marketing-pro), where it sits beside broader SEO, content and paid-media skills.

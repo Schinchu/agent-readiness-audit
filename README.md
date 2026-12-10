@@ -31,13 +31,13 @@ The script is standard-library Python. It makes no network request unless you pa
 With [skills.sh](https://skills.sh):
 
 ```bash
-npx skills add Schinchu/agent-readiness-audit
+npx skills add shubham-chinchalkar/agent-readiness-audit
 ```
 
 Or copy it by hand. The skill is the folder `skills/agent-readiness-audit`; keep the folder name `agent-readiness-audit`, because the Agent Skills standard requires it to match the skill's `name`.
 
 ```bash
-git clone https://github.com/Schinchu/agent-readiness-audit
+git clone https://github.com/shubham-chinchalkar/agent-readiness-audit
 # Claude Code, for all your projects:
 cp -r agent-readiness-audit/skills/agent-readiness-audit ~/.claude/skills/agent-readiness-audit
 # or for one project:
@@ -297,11 +297,11 @@ Crawler and vendor names are factual catalog data taken from those pages. WebMCP
 
 ## Part of Digital Marketing Pro
 
-This audit comes from [Digital Marketing Pro](https://github.com/Schinchu/digital-marketing-pro), the open-source marketing plugin, where the same script runs inside a brand-aware workflow next to skills for technical SEO, entity audits and AI-visibility follow-up. This repository is the audit alone: no plugin, no brand profile, no other skills.
+This audit comes from [Digital Marketing Pro](https://github.com/shubham-chinchalkar/digital-marketing-pro), the open-source marketing plugin, where the same script runs inside a brand-aware workflow next to skills for technical SEO, entity audits and AI-visibility follow-up. This repository is the audit alone: no plugin, no brand profile, no other skills.
 
 ## Origin
 
-This is a reviewed and hardened copy of the original MIT-licensed Agent Readiness skill (see [LICENSE](LICENSE) for the original copyright). See [CHANGELOG.md](CHANGELOG.md) for what changed. The script is kept identical to the copy in Schinchu/digital-marketing-pro (`scripts/agent-readiness-audit.py`), and the parity tests enforce it.
+This is a reviewed and hardened copy of the original MIT-licensed Agent Readiness skill (see [LICENSE](LICENSE) for the original copyright). See [CHANGELOG.md](CHANGELOG.md) for what changed. The script is kept identical to the copy in shubham-chinchalkar/digital-marketing-pro (`scripts/agent-readiness-audit.py`), and the parity tests enforce it.
 
 ## License
 
