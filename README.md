@@ -1,5 +1,7 @@
 # agent-readiness-audit
 
+[![tests](https://github.com/shubham-chinchalkar/agent-readiness-audit/actions/workflows/tests.yml/badge.svg)](https://github.com/shubham-chinchalkar/agent-readiness-audit/actions/workflows/tests.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE) [![Latest release](https://img.shields.io/github/v/release/shubham-chinchalkar/agent-readiness-audit?display_name=tag)](https://github.com/shubham-chinchalkar/agent-readiness-audit/releases)
+
 One skill: audit whether AI agents and AI crawlers can actually use a site, with a small offline script that reads the files you export and prints what it found.
 
 This skill reports evidence from a site's own files (its robots.txt, the HTML its server sends, a product feed). It does not predict rankings or citations, it does not decide anyone's crawler policy for them, and it never recommends llms.txt for Google.
